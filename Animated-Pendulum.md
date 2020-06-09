@@ -1,5 +1,11 @@
 ## Animated Pendulum
 
+---
+
+source code: [pendulum_animated.py](https://github.com/rjbourne/symphysics/blob/master/examples/pendulum_animated.py)
+
+---
+
 We begin with a setup similar to that in `pendulum.py` from [Basic Pendulum](https://github.com/rjbourne/symphysics/wiki/Basic-Pendulum)
 
 ```py
