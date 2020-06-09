@@ -7,4 +7,4 @@
 
 ### Other
 
-[Solar System](https://github.com/rjbourne/symphysics/wiki/Solar-System)
+1. [Solar System](https://github.com/rjbourne/symphysics/wiki/Solar-System)
