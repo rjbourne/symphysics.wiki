@@ -1,4 +1,11 @@
 ## Basic Pendulum
+
+---
+
+source code: [pendulum.py](https://github.com/rjbourne/symphysics/blob/master/examples/pendulum.py)
+
+---
+
 In this example we will use SystemL to create a basic pendulum
 
 First we make the necessary imports
