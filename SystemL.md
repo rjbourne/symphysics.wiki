@@ -1,7 +1,4 @@
-## symsystem
-Symlagrange provides the necessary tools to construct physical systems, and solve for the equations of motion. It further allows these equations of motion to be solved numerically to obtain a solution for given starting conditions and constants.
-
-### SystemL
+## SystemL
 The only type of system currnetly imlemented is SystemL, which is used to construct a system from a classical lagrangian. The development of a SystemL object is divided into three stages.
 
 1. Providing the generalised coordinates and lagrangian for the system - then calculating the equations of motion
