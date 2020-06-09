@@ -97,7 +97,7 @@ Creates a Trace object within the Animate object that will be rendered on a figu
 
 `column`: The column of the figure on which to plot the trace
 
-#### create_fade(self,p,length,color = None, row=1, column=1):
+#### create_fade(self,`p`,`length`,`color` = None, `row`=1, `column`=1):
 
 Creates a Fade object within the Animate object that will be rendered on a figure. The fade is a curve tracking the past locations of a particle, that fades out to transparency over time.
 
@@ -131,13 +131,13 @@ Updates the locations of all the objects withi the animate object using the data
 
 `j`: The index at which to get the coordinate data from the data array provided
 
-#### run(self, fps):
+#### run(self, `fps`):
 
 Run the animation live in a matplotlib window. This may be laggy on some computers - saving animations to file is strongly recommended for most purposes.
 
 `fps`: The frames per second of the animation - for real time playback this should correspond to the frames per second of the data array
 
-#### savegif(self, filename, fps):
+#### savegif(self, `filename`, `fps`):
 
 Save the animation into an animated gif file. This method requires PIL to be installed.
 
@@ -145,7 +145,7 @@ Save the animation into an animated gif file. This method requires PIL to be ins
 
 `fps`: The frames per second of the animation - for real time playback this should correspond to the frames per second of the data array
 
-#### savemp4(self, filename, fps, ffmpeg_loc='C:/FFmpeg/bin/ffmpeg', dpi=500):
+#### savemp4(self, `filename`, `fps`, `ffmpeg_loc`='C:/FFmpeg/bin/ffmpeg', `dpi`=500):
 
 Save the animation into an mp4 file. This method requires ffmpeg to be installed.
 
