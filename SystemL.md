@@ -82,6 +82,4 @@ A STATIC method to load up a saved SystemL object from a .lag file
 
 `returns`: A reference to the SystemL object that has been created from the file
 
-$$
-\frac{1}{2}
-$$
+henece $\frac{1}{2}$
