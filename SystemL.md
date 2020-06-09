@@ -1,5 +1,7 @@
+*last updated 09/06/2020*
+
 ## SystemL
-The only type of system currently imlemented is SystemL, which is used to construct a system from a classical lagrangian. The development of a SystemL object is divided into three stages.
+The only type of system currently implemented is SystemL, which is used to construct a system from a classical lagrangian. The development of a SystemL object is divided into three stages.
 
 1. Providing the generalised coordinates and lagrangian for the system - then calculating the equations of motion
 2. Creation of lambda functions of the equations of motion for numpy to use
@@ -9,9 +11,9 @@ IMPORTANT: sympy functions and constants ending `_temp` and `_mult` are reserved
 
 ### Methods
 
-#### __init__(self,  `L`=None, `coords`=None,`constraints`=[] ,`LU`=True, `diagnostic`=False):
+#### \_\_init__(self,  `L`=None, `coords`=None,`constraints`=[] ,`LU`=True, `diagnostic`=False):
 
-If no additional arguments are given a blank Systeml object is created. Alternatively a Lagrangian and coordinate system may be provided as `L` and `coords`. In this case the first stage of development is completed and the equations of motion will be calulated by calling the `update()` method (below)
+If no additional arguments are given a blank SystemL object is created. Alternatively a Lagrangian and coordinate system may be provided as `L` and `coords`. In this case the first stage of development is completed and the equations of motion will be calulated by calling the `update()` method (below)
 
 `L`: The lagrangian of the system given as a sympy expression in terms of the coordinates (below) and sympy symbols which are treated as constants
 
