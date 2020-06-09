@@ -2,7 +2,7 @@
 
 ---
 
-source code: [pendulum.py](https://github.com/rjbourne/symphysics/blob/master/examples/solar_system.py)
+source code: [solar_system.py](https://github.com/rjbourne/symphysics/blob/master/examples/solar_system.py)
 
 ---
 
