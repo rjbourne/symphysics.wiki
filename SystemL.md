@@ -118,6 +118,7 @@ which outputs
 >>>\left[ \dot{\omega}_{\theta} = - \frac{g \operatorname{sin}\left(\theta\right)}{l}\right]
 ```
 The first of these is the sympy object, the second is a latex respresentation of it:
+
 ![equation](https://latex.codecogs.com/svg.latex?%5Cleft%5B%20%5Cdot%7B%5Comega%7D_%7B%5Ctheta%7D%20%3D%20-%20%5Cfrac%7Bg%20%5Coperatorname%7Bsin%7D%5Cleft%28%5Ctheta%5Cright%29%7D%7Bl%7D%5Cright%5D)
 
 Note the use of omega_theta for the second derivative of theta with respect to time - SystemL creates all equations of motion as first order ODEs. You can access the full list with the attribute `motion1`, whch will also give us the trivial ODE:
