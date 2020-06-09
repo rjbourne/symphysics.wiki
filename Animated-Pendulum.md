@@ -34,7 +34,7 @@ initials = [1, 0]
 times = np.linspace(0,5,100) #20 fps for 5 seconds
 data = Pendulum.ODESolve(initials, times, consts)
 ```
-We wish to add two particles, a pivot and a pendulum bob, so we define functions to take the generalised coordinates and return [x,y] corrdinates:
+We wish to add two particles, a pivot and a pendulum bob, so we define functions to take the generalised coordinates and return [x,y] coordinates:
 
 ```py
 def pivotConv(a):
