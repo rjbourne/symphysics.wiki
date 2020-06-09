@@ -7,5 +7,3 @@ The symphysics library contains the following tools
 
  - SystemL
  - Animate
-
-Find the wiki at: https://github.com/rjbourne/symphysics/wiki
