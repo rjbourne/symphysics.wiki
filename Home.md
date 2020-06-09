@@ -5,5 +5,5 @@ The symphysics library for creating physics simulations using python and sympy
 
 The symphysics library contains the following tools
 
- - symsystem
- - sprites
+ - SystemL
+ - Animate
