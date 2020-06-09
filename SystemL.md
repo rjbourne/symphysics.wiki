@@ -81,3 +81,7 @@ A STATIC method to load up a saved SystemL object from a .lag file
 `filename`: A string giving the filepath and filename, excluding the extension.
 
 `returns`: A reference to the SystemL object that has been created from the file
+
+```math
+\frac{1}{2}
+```
